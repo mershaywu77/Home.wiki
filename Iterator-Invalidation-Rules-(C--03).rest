@@ -1,3 +1,4 @@
+
 I've not found a tidy, all-in-one table of all the C++ 2003 container iterator invalidation rules.
 So, with references, here they are!
 Insertion
