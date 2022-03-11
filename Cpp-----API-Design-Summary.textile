@@ -31,5 +31,6 @@
 	In C++, this means making all virtual methods protected.
 4.11 Strive for property-based APIs
 	
-![image](https://user-images.githubusercontent.com/17861461/157867334-b9545c20-feb5-453c-842d-5ee6e9e81768.png)
+![image](https://user-images.githubusercontent.com/17861461/157867415-6a3fe370-28e0-4d27-8975-4d2d1283454f.png)
+
 
