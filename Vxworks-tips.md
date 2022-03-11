@@ -43,8 +43,6 @@ It was found when telnet to a vxworks image, the command "i" or "help" can not s
 
 It was confirmed it is related to the MTU size, see https://en.wikipedia.org/wiki/Maximum_transmission_unit
 
-And the email exchange explain the reason. mtu size.pdf
-
 Solution:
 
 Manual change the MTU size make sure it >1536 see https://support.zen.co.uk/kb/Knowledgebase/Changing-the-MTU-size-in-Windows-Vista-7-or-8
