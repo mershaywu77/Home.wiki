@@ -38,7 +38,7 @@ The following example sets a breakpoint on the kernel function fioFormatV(). The
 
     value = 0 = 0x0
 
-Vxworks telnet can not show task information# 
+# Vxworks telnet can not show task information
 It was found when telnet to a vxworks image, the command "i" or "help" can not show the result. 
 
 It was confirmed it is related to the MTU size, see https://en.wikipedia.org/wiki/Maximum_transmission_unit
