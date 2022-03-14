@@ -1,2 +1,2 @@
-State Machine Guideline
+State Machine Guideline   
 http://agilemodeling.com/style/stateChartDiagram.htm
